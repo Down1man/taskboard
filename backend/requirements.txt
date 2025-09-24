@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+alembic
+databases
+pydantic
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
